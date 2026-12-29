@@ -92,3 +92,8 @@ li { margin: .3rem 0; }
   padding: 3.5rem 0 4rem;
 }
 .hero h1, .hero p { text-shadow: 0 1px 8px rgba(19,27,43,.8); }
+
+/* Footer: slate band with a teal line on top, matching the header */
+.site-footer { background: var(--slate); color: #fff; border-top: 4px solid var(--teal); }
+.site-footer a { color: var(--mint); }
+.site-footer a:hover { color: #fff; }
