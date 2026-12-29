@@ -99,3 +99,5 @@ li { margin: .3rem 0; }
 .site-footer a:hover { color: #fff; }
 /* Fill any space below a short page with the footer color */
 html { background: var(--slate); }
+/* Header: teal line along the bottom, matching the footer */
+.site-header { border-bottom: 4px solid var(--teal); }
