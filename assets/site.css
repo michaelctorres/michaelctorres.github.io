@@ -104,3 +104,5 @@ html { background: var(--slate); }
 /* No Ads symbol at the right of the footer */
 .site-footer .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .site-footer .no-ads { flex: none; width: 48px; height: 48px; }
+/* Product links on the first line of the footer */
+.site-footer .footer-links a { font-weight: 600; }
