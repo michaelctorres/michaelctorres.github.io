@@ -111,3 +111,5 @@ html { background: var(--slate); }
 /* Privacy page: smaller numbered headings under the policy title */
 article h3 { font-size: 1.05rem; margin: 1.5rem 0 .4rem; }
 article .callout { margin: 1rem 0 1.5rem; }
+.deal { display: inline-block; margin-left: .3rem; padding: 0 .4rem; border: 1px solid var(--mint); border-radius: 999px; color: var(--mint) !important; font-size: .75em; font-weight: 600; line-height: 1.5; text-decoration: none; vertical-align: .1em; }
+.site-footer .deal:hover { background: var(--mint); color: var(--night) !important; }
