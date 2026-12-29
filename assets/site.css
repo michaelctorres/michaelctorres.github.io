@@ -106,3 +106,5 @@ html { background: var(--slate); }
 .site-footer .no-ads { flex: none; width: 48px; height: 48px; }
 /* Product links on the first line of the footer */
 .site-footer .footer-links a { font-weight: 600; }
+/* A little space between the product links and the support email */
+.site-footer .footer-links { margin-bottom: .75rem; }
