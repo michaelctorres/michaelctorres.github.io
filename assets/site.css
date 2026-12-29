@@ -82,3 +82,13 @@ li { margin: .3rem 0; }
   .hero h1 { font-size: 1.55rem; }
   article h1 { font-size: 1.55rem; }
 }
+
+/* Banner: drawn desk with plans, files and letters, dimmed under the dark theme */
+.hero {
+  background:
+    radial-gradient(ellipse at 45% 45%, rgba(19,27,43,.85) 0%, rgba(19,27,43,.5) 75%),
+    url("desk.svg") center / cover no-repeat,
+    linear-gradient(180deg, var(--slate) 0%, var(--night) 100%);
+  padding: 3.5rem 0 4rem;
+}
+.hero h1, .hero p { text-shadow: 0 1px 8px rgba(19,27,43,.8); }
