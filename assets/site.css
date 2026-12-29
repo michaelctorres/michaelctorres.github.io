@@ -39,7 +39,7 @@ a:hover { color: var(--teal); }
 
 /* Hero on the home page */
 .hero { background: linear-gradient(180deg, var(--slate) 0%, var(--night) 100%); color: #fff; padding: 2.5rem 0 3rem; }
-.hero h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 .75rem; }
+.hero h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 .75rem; color: #fff; }
 .hero p { color: var(--mint); margin: 0; font-size: 1.1rem; }
 
 main { padding: 2rem 0 3rem; }
